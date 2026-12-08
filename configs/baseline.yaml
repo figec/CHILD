@@ -1,0 +1,12 @@
+# Base OOD detectors without human feedback (Table 1, rows MSP ... OODD).
+# The detector is selected on the command line:
+#   python -m child.eval --config configs/baseline.yaml --score msp --in_dataset skin40
+
+use_humun: false
+
+# detector-specific hyper-parameters (defaults of the paper)
+react_threshold: 98
+logitGap_N_ratio: 0.2
+ash_percentile: 95
+
+seed: 5

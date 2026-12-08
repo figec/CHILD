@@ -1,0 +1,21 @@
+# CHILD main experiment (Table 1, row "OODD++Ours").
+# Every value can be overridden on the command line, e.g.
+#   python -m child.eval --config configs/child.yaml --in_dataset ISIC2019 --seed 0
+
+score: OODD            # base detector (reads pre-computed OODD scores from --cache-dir)
+use_humun: true        # enable risk-aware selection + score calibration
+
+# --- human feedback budget and sample selection ---
+feedback_ratio: 0.05   # rho: 5% of the stream may be reviewed
+select: risk           # asymmetric risk interval on the ID side of the boundary
+quantile: 1            # alpha: quantile level (%) defining the interval width
+cold_num: 0            # no cold start
+
+# --- score calibration ---
+alpha: 0.08            # beta: calibration coefficient
+hard_assign_alpha: 1.0 # strength of the hard-assignment term H_t
+skip_threshold: 0.8    # eta: semantic confidence threshold
+filter_threshold: 1.0  # redundancy control of the feedback caches
+K: 1                   # maximum cosine similarity
+
+seed: 5

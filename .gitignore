@@ -1,0 +1,35 @@
+# ---------------------------------------------------------------------------
+# Large artifacts: in this working copy these are symlinks to the original
+# storage locations and must never be committed.
+# ---------------------------------------------------------------------------
+data
+result
+cache
+checkpoints
+trained_weights/
+training_logs/
+output/
+log/
+wandb/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# ---------------------------------------------------------------------------
+# Editors / OS / misc
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+.env
+*.ray.lock
+.ipynb_checkpoints/

@@ -1,0 +1,18 @@
+# Core dependencies (versions of the environment used for the paper experiments:
+# Python 3.9, CUDA 11.8)
+torch==2.2.2
+torchvision==0.17.2
+numpy==1.24.4
+scipy==1.13.1
+scikit-learn==1.6.1
+pandas==2.3.3
+matplotlib==3.9.4
+seaborn==0.13.2
+tqdm==4.67.1
+PyYAML==6.0.3
+tensorboard==2.20.0      # training logs of train_isic.py
+Pillow==11.3.0
+
+# Optional: only required by the CLIP-based scoring helper
+# (utils.detection_util.get_ood_scores_clip), which is not used by CHILD.
+# transformers==4.57.3
